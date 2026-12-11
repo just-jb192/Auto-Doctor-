@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Auto Doctors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/auto doctors.jpg">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <h1>AUTO<span>DOCTORS</span></h1>
+        <div class="loader-line"></div>
+        <p>PREPARING YOUR EXPERIENCE...</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            AUTO<span>DOCTORS</span>
+        </a>
+
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="#contact-form" class="nav-button">
+            GET A QUOTE
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+        aria-label="Toggle navigation">☰</button>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="contact-hero">
+
+        <p class="eyebrow">WE'RE HERE TO HELP</p>
+
+        <h1>LET'S GET YOU<br><span>BACK ON THE ROAD.</span></h1>
+
+        <p>
+            Have questions about your vehicle or need assistance?
+            Get in touch with the Auto Doctors team.
+        </p>
+
+        <div class="breadcrumb">
+            <a href="index.html">HOME</a>
+            <span>/</span>
+            <span>CONTACT</span>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-details">
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <h3>CALL US</h3>
+            <p>Speak to us directly.</p>
+
+            <a href="tel:+27635574888">063 557 4888</a>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+
+            <h3>WHATSAPP</h3>
+            <p>Send us an enquiry.</p>
+
+            <a href="https://wa.me/27635574888"
+            target="_blank" rel="noopener noreferrer">
+                Chat with us
+            </a>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <h3>OUR LOCATION</h3>
+            <p>Visit us in Daveyton.</p>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Auto+Doctors+Daveyton"
+            target="_blank" rel="noopener noreferrer">
+                Get directions
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM -->
+    <section class="contact-form-section" id="contact-form">
+
+        <div class="form-intro">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>HAVE A QUESTION?<br><span>LET'S TALK.</span></h2>
+
+            <p>
+                Tell us a little about your vehicle and the
+                assistance you need. We'll be happy to hear from you.
+            </p>
+
+            <div class="form-note">
+                <i class="fa-solid fa-circle-info"></i>
+                You can also contact us directly through WhatsApp.
+            </div>
+
+        </div>
+
+
+        <!-- FORMSPREE FORM -->
+        <form
+            class="enquiry-form"
+            id="enquiry-form"
+            action="https://formspree.io/f/mqpbpero"
+            method="POST"
+        >
+
+            <div class="input-row">
+
+                <div class="form-group">
+                    <label for="name">FULL NAME</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">PHONE NUMBER</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Your phone number"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+                <label for="email">EMAIL ADDRESS</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your email address"
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="service">SERVICE REQUIRED</label>
+
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="Panel Beating">Panel Beating</option>
+                    <option value="Spray Painting">Spray Painting</option>
+                    <option value="Accident Repairs">Accident Repairs</option>
+                    <option value="Other Enquiry">Other Enquiry</option>
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+                <label for="message">YOUR MESSAGE</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us how we can help..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <input
+                type="hidden"
+                name="_subject"
+                value="New Auto Doctors Website Enquiry"
+            >
+
+            <button type="submit" class="primary-btn">
+                SEND ENQUIRY
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p class="form-note">
+                Your enquiry will be sent to the Auto Doctors team.
+            </p>
+
+        </form>
+
+    </section>
+
+
+    <!-- MAP SECTION -->
+    <section class="map-section">
+
+        <div class="map-heading">
+            <p class="eyebrow">FIND US</p>
+            <h2>VISIT <span>AUTO DOCTORS</span></h2>
+            <p>Find us in Daveyton, South Africa.</p>
+        </div>
+
+        <div class="map-placeholder">
+            <a href="https://www.google.com/maps/search/?api=1&query=Auto+Doctors+Daveyton"
+            target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-map-location-dot"></i>
+                OPEN LOCATION IN GOOGLE MAPS
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="logo">
+            AUTO<span>DOCTORS</span>
+        </a>
+
+        <p>© 2026 Auto Doctors. All rights reserved.</p>
+
+        <p>Daveyton, South Africa</p>
+
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/27635574888"
+    class="whatsapp-float"
+    target="_blank" rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
