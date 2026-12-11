@@ -86,14 +86,4 @@ The website should open in your browser.
 - Improve search engine optimisation (SEO).
 - Publish the approved website using a custom domain.
 
-## Disclaimer
-
-This project was independently developed as a website design and development concept for portfolio and demonstration purposes.
-
-It is not an official Auto Doctors website and does not imply an existing business partnership, endorsement or approval.
-
-Business information, images, contact details and service descriptions must be verified and approved before the website is used commercially.
-
----
-
 **Developed with HTML, CSS and JavaScript.**
